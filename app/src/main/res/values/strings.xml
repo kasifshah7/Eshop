@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">ShopKart</string>
+    <string name="tagline_plus">Plus Marketplace</string>
+    <string name="sign_in_google">Sign in with Google</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="search_hint">Search mobiles, fashion, electronics…</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="buy_now">Buy Now</string>
+    <string name="place_order">Place Order</string>
+    <string name="sell_product">List Product</string>
+    <string name="empty_cart_title">Your ShopKart cart is empty!</string>
+    <string name="empty_cart_subtitle">Explore top deals across electronics, fashion, and home essentials.</string>
+</resources>

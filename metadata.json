@@ -1,0 +1,6 @@
+{
+  "name": "ShopKart",
+  "description": "A multi-category e-commerce marketplace app inspired by Flipkart to browse, buy, and sell products across electronics, fashion, home, groceries, and more.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
